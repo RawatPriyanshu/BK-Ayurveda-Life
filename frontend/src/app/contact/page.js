@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -59,39 +58,31 @@ export default function ContactPage() {
       <Header />
 
       <main className="bg-[#FAF8EF]">
-
         {/* ================= HERO SECTION ================= */}
         <section className="bg-[#eefce0] py-14 md:py-20">
           <div className="container text-center">
-
             <span className="inline-flex items-center gap-2 rounded-full border border-[#D9D0B6] bg-white/70 px-4 py-2 text-xs text-[#173D2C]">
               <Leaf size={14} />
               We're Here to Help
             </span>
 
             <h1 className="mt-5 text-4xl sm:text-5xl md:text-6xl text-[#173D2C]">
-              Let's Start a
-              <span className="italic"> Conversation.</span>
+              Let's Start a<span className="italic"> Conversation.</span>
             </h1>
 
             <p className="max-w-xl mx-auto mt-5 text-sm sm:text-base leading-relaxed text-[#68685E]">
               Have a question about our products, ingredients or your hair care
               ritual? We'd love to hear from you. Reach out and let us help you.
             </p>
-
           </div>
         </section>
-
 
         {/* ================= CONTACT SECTION ================= */}
         <section className="py-14 md:py-20 bg-white">
           <div className="container">
-
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
-
               {/* LEFT SIDE */}
               <div className="flex flex-col">
-
                 {/* Contact Image */}
                 <div className="relative h-[280px] sm:h-[350px] lg:h-[390px] rounded-2xl overflow-hidden">
                   <Image
@@ -105,7 +96,6 @@ export default function ContactPage() {
 
                 {/* Contact Introduction */}
                 <div className="mt-8">
-
                   <span className="text-xs uppercase tracking-[0.2em] text-[#9A843A]">
                     Get in Touch
                   </span>
@@ -121,62 +111,72 @@ export default function ContactPage() {
                     an order or simply want to know more about our Ayurvedic
                     formulations, our team is here to assist.
                   </p>
-
                 </div>
-
 
                 {/* CONTACT DETAILS */}
                 <div className="mt-8 space-y-5">
-
                   {/* Email */}
                   <div className="flex items-start gap-4">
-
                     <div className="w-11 h-11 shrink-0 rounded-full bg-[#173D2C] text-white flex items-center justify-center">
-                      <Mail size={18} />
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.8"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      >
+                        <rect x="2" y="2" width="20" height="20" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle
+                          cx="18"
+                          cy="6"
+                          r="1"
+                          fill="currentColor"
+                          stroke="none"
+                        />
+                      </svg>
                     </div>
 
                     <div>
-                      <h3 className="text-base text-[#173D2C]">
-                        Email Us
-                      </h3>
+                      <h3 className="text-base text-[#173D2C]">Message us</h3>
 
-                      <p className="text-sm text-[#68685E] mt-1">
-                        support@bkayurvedalife.com
-                      </p>
+                      <a
+                        href="https://www.instagram.com/bk_ayurveda_life_hair_oil/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm text-[#e1ae38] hover:text-white transition-colors"
+                      >
+                        @bk_ayurveda_life_hair_oil
+                      </a>
                     </div>
-
                   </div>
-
 
                   {/* Location */}
                   <div className="flex items-start gap-4">
-
                     <div className="w-11 h-11 shrink-0 rounded-full bg-[#173D2C] text-white flex items-center justify-center">
                       <MapPin size={18} />
                     </div>
 
                     <div>
-                      <h3 className="text-base text-[#173D2C]">
-                        Our Location
-                      </h3>
+                      <h3 className="text-base text-[#173D2C]">Our Location</h3>
 
                       <p className="text-sm text-[#68685E] mt-1">
                         [Your Business Address], India
                       </p>
                     </div>
-
                   </div>
-
                 </div>
               </div>
-
 
               {/* RIGHT SIDE - CONTACT FORM */}
               <div
                 id="contact-form"
                 className="bg-white border border-[#E5E0D2] rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm"
               >
-
                 <span className="text-xs uppercase tracking-[0.2em] text-[#9A843A]">
                   Send Us a Message
                 </span>
@@ -189,13 +189,11 @@ export default function ContactPage() {
                   Fill out the form below and tell us what's on your mind.
                 </p>
 
-
                 <form
                   action="/api/contact"
                   method="POST"
                   className="mt-8 space-y-5"
                 >
-
                   {/* Name */}
                   <div>
                     <label
@@ -215,10 +213,8 @@ export default function ContactPage() {
                     />
                   </div>
 
-
                   {/* Email & Phone */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-
                     <div>
                       <label
                         htmlFor="email"
@@ -253,9 +249,7 @@ export default function ContactPage() {
                         className="w-full border border-[#E5E0D2] rounded-lg px-4 py-3 text-sm outline-none focus:border-[#173D2C] focus:ring-1 focus:ring-[#173D2C] placeholder:text-[#AAA69B]"
                       />
                     </div>
-
                   </div>
-
 
                   {/* Subject */}
                   <div>
@@ -277,13 +271,9 @@ export default function ContactPage() {
                         Select a subject
                       </option>
 
-                      <option value="Product Enquiry">
-                        Product Enquiry
-                      </option>
+                      <option value="Product Enquiry">Product Enquiry</option>
 
-                      <option value="Order Related">
-                        Order Related
-                      </option>
+                      <option value="Order Related">Order Related</option>
 
                       <option value="Shipping and Delivery">
                         Shipping & Delivery
@@ -293,12 +283,9 @@ export default function ContactPage() {
                         Product Ingredients
                       </option>
 
-                      <option value="Other">
-                        Other
-                      </option>
+                      <option value="Other">Other</option>
                     </select>
                   </div>
-
 
                   {/* Message */}
                   <div>
@@ -319,7 +306,6 @@ export default function ContactPage() {
                     />
                   </div>
 
-
                   {/* Submit Button */}
                   <button
                     type="submit"
@@ -332,25 +318,18 @@ export default function ContactPage() {
                   <p className="text-xs text-center text-[#969286]">
                     We appreciate you reaching out to BK Ayurveda.
                   </p>
-
                 </form>
-
               </div>
             </div>
-
           </div>
         </section>
-
 
         {/* ================= FREQUENTLY ASKED QUESTIONS ================= */}
         <section className="bg-[#FAF8EF] py-16 sm:py-20 lg:py-24">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-
             <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr] gap-10 lg:gap-16">
-
               {/* FAQ LEFT SIDE */}
               <div className="flex flex-col items-start">
-
                 <span className="text-xs uppercase tracking-[0.2em] text-[#9A843A]">
                   Got Questions?
                 </span>
@@ -360,17 +339,14 @@ export default function ContactPage() {
                 </h2>
 
                 <p className="mt-5 text-sm sm:text-base leading-relaxed text-[#68685E] max-w-md">
-                  Everything you need to know about our products,
-                  ingredients and hair care rituals. Can't find your
-                  answer? We're always happy to help.
+                  Everything you need to know about our products, ingredients
+                  and hair care rituals. Can't find your answer? We're always
+                  happy to help.
                 </p>
-
               </div>
-
 
               {/* FAQ RIGHT SIDE - ACCORDION */}
               <div className="space-y-3">
-
                 {faqs.map((faq, index) => {
                   const isOpen = openIndex === index;
 
@@ -383,7 +359,6 @@ export default function ContactPage() {
                           : "border-[#E5E0D2] hover:border-[#C8BFA5]"
                       }`}
                     >
-
                       {/* Question Button */}
                       <button
                         type="button"
@@ -392,7 +367,6 @@ export default function ContactPage() {
                         aria-controls={`faq-answer-${index}`}
                         className="w-full cursor-pointer flex items-center justify-between gap-4 text-left p-5 sm:p-6"
                       >
-
                         <span className="text-sm sm:text-base font-medium text-[#173D2C] leading-relaxed">
                           {faq.question}
                         </span>
@@ -411,9 +385,7 @@ export default function ContactPage() {
                             }`}
                           />
                         </span>
-
                       </button>
-
 
                       {/* Smooth Animated Answer */}
                       <div
@@ -425,42 +397,28 @@ export default function ContactPage() {
                             : "grid-rows-[0fr] opacity-0"
                         }`}
                       >
-
                         <div className="overflow-hidden">
-
                           <div className="px-5 sm:px-6 pb-5 sm:pb-6">
-
                             <div className="border-t border-[#EAE8DF] pt-4">
-
                               <p className="text-sm leading-relaxed text-[#68685E]">
                                 {faq.answer}
                               </p>
-
                             </div>
-
                           </div>
-
                         </div>
-
                       </div>
-
                     </div>
                   );
                 })}
-
               </div>
-
             </div>
           </div>
         </section>
 
-
         {/* ================= BOTTOM CTA ================= */}
         <section className="pb-14 md:pb-20 bg-white">
           <div className="container">
-
             <div className="bg-[#eefce0] border border-[#E5C8BC] rounded-2xl px-6 py-10 sm:p-12 text-center">
-
               <div className="w-12 h-12 mx-auto rounded-full bg-[#173D2C] text-white flex items-center justify-center">
                 <MessageCircle size={22} />
               </div>
@@ -473,12 +431,9 @@ export default function ContactPage() {
                 Thank you for being a part of our journey. We look forward to
                 helping you discover a more thoughtful approach to hair care.
               </p>
-
             </div>
-
           </div>
         </section>
-
       </main>
 
       <Footer />

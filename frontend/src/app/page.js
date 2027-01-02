@@ -65,28 +65,40 @@ const additionalProduct = {
 
 const herbs = [
   {
-    botanical: "ECLIPTA ALBA",
+    botanical: "ECLIPTA PROSTRATA",
     name: "Bhringraj",
     description:
-      'Known as the "King of Herbs" in Ayurveda for awakening dormant hair follicles and reducing breakage.',
+      "A cherished Ayurvedic botanical traditionally used in hair care preparations and herbal scalp oils.",
   },
   {
-    botanical: "EMBLICA OFFICINALIS",
-    name: "Wild Amla",
+    botanical: "PHYLLANTHUS EMBLICA",
+    name: "Amala",
     description:
-      "Rich in natural Vitamin C and antioxidants to fortify strands and preserve deep natural pigment.",
+      "Known in Ayurveda as Amalaki, this traditional botanical is valued in natural hair care rituals.",
   },
   {
-    botanical: "HIBISCUS ROSA",
-    name: "Red Hibiscus",
+    botanical: "BACOPA MONNIERI",
+    name: "Brahmi",
     description:
-      "Naturally conditions dry ends with plant mucilage for effortless detangling and mirror-like shine.",
+      "A traditional Ayurvedic herb used in botanical preparations and mindful hair care rituals.",
   },
   {
-    botanical: "AZADIRACHTA INDICA",
-    name: "Fresh Neem",
+    botanical: "NARDOSTACHYS JATAMANSI",
+    name: "Jatamansi",
     description:
-      "Soothes scalp irritation and maintains a balanced, flake-free scalp microbiome between washes.",
+      "A traditional Himalayan herb valued for its use in classical Ayurvedic preparations.",
+  },
+  {
+    botanical: "TRIGONELLA FOENUM-GRAECUM",
+    name: "Methi",
+    description:
+      "Fenugreek seeds have a long history in traditional Indian hair care preparations.",
+  },
+  {
+    botanical: "GLYCYRRHIZA GLABRA",
+    name: "Mulethi",
+    description:
+      "Licorice root is a recognised Ayurvedic botanical used in traditional personal care formulations.",
   },
 ];
 export default function Home() {
@@ -547,7 +559,7 @@ export default function Home() {
                 size="md"
                 className="w-full sm:w-auto shrink-0"
               >
-                Add Duo – ₹998
+                Add Duo – ₹2499
                 <ArrowRight size={15} />
               </Button>
             </div>
@@ -577,20 +589,20 @@ export default function Home() {
               </p>
 
               <p className="mt-3 text-sm text-[#68685E] leading-relaxed">
-                Every bottle begins with carefully selected botanicals and a
-                thoughtful approach to everyday hair care.
+                Six carefully selected botanicals, inspired by nature and
+                traditional hair care rituals.
               </p>
             </div>
 
-            {/* Herbs Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6">
+            {/* Herbs Grid - 6 Cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
               {herbs.map((herb, index) => (
                 <div
                   key={herb.botanical}
                   className="group flex flex-col bg-[#FAF8EF] border border-[#D9D0B6] rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
                 >
                   {/* Card Top */}
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-3">
                     <span className="text-[10px] sm:text-[11px] font-medium tracking-[0.12em] text-[#8A7830] uppercase">
                       {herb.botanical}
                     </span>
@@ -605,7 +617,7 @@ export default function Home() {
                     {herb.name}
                   </h3>
 
-                  {/* Divider */}
+                  {/* Gold Divider */}
                   <div className="w-10 h-[2px] bg-[#D4AF37] mt-3 transition-all duration-300 group-hover:w-16" />
 
                   {/* Description */}
@@ -624,7 +636,6 @@ export default function Home() {
             </div>
           </div>
         </section>
-
         {/* Rooted in sacred herbs section */}
 
         {/* testimonials section */}

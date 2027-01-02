@@ -64,27 +64,23 @@ export default function About() {
       <Header />
 
       <main className="overflow-hidden">
-
         {/* Hero Section */}
         <section className="relative bg-[#eefce0] py-12 md:py-16 lg:py-20">
           <div className="container grid grid-cols-1 md:grid-cols-2 items-center gap-10">
-
             <div className="order-2 md:order-1">
-
               <span className="inline-flex items-center gap-2 rounded-full border border-[#D9D0B6] bg-[#FFFDF5] px-3 py-1.5 text-xs text-[#173D2C]">
                 <Leaf size={13} />
                 Our Story • Rooted in Ayurveda
               </span>
 
               <h1 className="mt-5 text-4xl lg:text-6xl leading-[1.12] text-[#173D2C]">
-                Nature&apos;s Wisdom,
-                Crafted with 
+                Nature&apos;s Wisdom, Crafted with
                 <span className="italic"> Purpose.</span>
               </h1>
 
               <p className="mt-5 max-w-lg text-sm sm:text-base leading-relaxed text-[#55574E]">
-                At BK Ayurveda, we believe hair care should return to
-                whole, unrefined botanicals. Inspired by classical Ayurvedic
+                At BK Ayurveda, we believe hair care should return to whole,
+                unrefined botanicals. Inspired by classical Ayurvedic
                 traditions, we bring together carefully selected herbs and
                 patient craftsmanship to create a more thoughtful hair care
                 ritual.
@@ -107,14 +103,12 @@ export default function About() {
                 className="object-cover"
               />
             </div>
-
           </div>
         </section>
 
         {/* Brand Philosophy */}
         <section className="bg-[#FAF8EF] py-14 sm:py-20">
           <div className="container">
-
             <div className="max-w-3xl mx-auto text-center">
               <span className="text-xs tracking-[0.2em] uppercase text-[#8A7830]">
                 The BK Ayurveda Philosophy
@@ -136,11 +130,10 @@ export default function About() {
 
             {/* Brand Statistics */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
-
               {[
-                ["18", "Whole Ayurvedic Herbs"],
                 ["72 hrs", "Slow Herbal Infusion"],
-                ["100%", "Sulfate & Paraben Free"],
+                ["Gentle Care", "Inspired by Ayurveda"],
+                ["Natural Care", "Traditional Hair Care Ritual"],
                 ["12,000+", "Rituals Shared"],
               ].map(([number, label]) => (
                 <div
@@ -155,7 +148,6 @@ export default function About() {
                   </p>
                 </div>
               ))}
-
             </div>
           </div>
         </section>
@@ -163,7 +155,6 @@ export default function About() {
         {/* Our Story */}
         <section className="bg-white py-16 sm:py-20">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-
             <div className="relative aspect-[5/4] rounded-2xl overflow-hidden bg-[#F8F5EC]">
               <Image
                 src="https://res.cloudinary.com/drq2a0262/image/upload/v1798455511/herbal_cwijqp.jpg"
@@ -181,46 +172,43 @@ export default function About() {
 
               <h2 className="mt-3 text-3xl sm:text-4xl text-[#173D2C] leading-tight">
                 More Than Hair Care,
-                <br />
-                A Return to Roots.
+                <br />A Return to Roots.
               </h2>
 
               <div className="space-y-4 mt-6 text-sm sm:text-base leading-relaxed text-[#55574E]">
                 <p>
-                  We started with a simple belief: hair care should respect
-                  the ingredients it is made from and the traditions that
-                  inspired it.
+                  We started with a simple belief: hair care should respect the
+                  ingredients it is made from and the traditions that inspired
+                  it.
                 </p>
 
                 <p>
                   Ayurveda has long celebrated the use of herbs such as
-                  Bhringraj, Amla, Neem and Hibiscus in personal care.
-                  These botanicals became the inspiration behind our
-                  Kesh Badhri formulations.
+                  Bhringraj, Amla, Neem and Hibiscus in personal care. These
+                  botanicals became the inspiration behind our Kesh Badhri
+                  formulations.
                 </p>
 
                 <p>
                   Our focus is on bringing together traditional preparation
-                  methods and a thoughtful modern approach, creating
-                  products that make everyday hair care feel like a
-                  meaningful ritual.
+                  methods and a thoughtful modern approach, creating products
+                  that make everyday hair care feel like a meaningful ritual.
                 </p>
               </div>
 
               <div className="mt-7 border-l-2 border-[#D4AF37] pl-4">
                 <p className="text-lg italic text-[#173D2C]">
-                  &quot;Rooted in tradition. Made with patience. Inspired by nature.&quot;
+                  &quot;Rooted in tradition. Made with patience. Inspired by
+                  nature.&quot;
                 </p>
               </div>
             </div>
-
           </div>
         </section>
 
         {/* Our Craft */}
         <section className="bg-[#F5F2E9] py-16 sm:py-20">
           <div className="container">
-
             <div className="max-w-2xl mx-auto text-center mb-12">
               <span className="text-xs uppercase tracking-[0.2em] text-[#8A7830]">
                 The Art of Preparation
@@ -231,14 +219,12 @@ export default function About() {
               </h2>
 
               <p className="mt-3 text-sm text-[#68685E] leading-relaxed">
-                Every Kesh Badhri bottle follows a three-stage
-                apothecary discipline, inspired by traditional
-                Ayurvedic preparation.
+                Every Kesh Badhri bottle follows a three-stage apothecary
+                discipline, inspired by traditional Ayurvedic preparation.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-
               {craftSteps.map((step) => {
                 const Icon = step.icon;
 
@@ -267,7 +253,6 @@ export default function About() {
                   </div>
                 );
               })}
-
             </div>
           </div>
         </section>
@@ -275,7 +260,6 @@ export default function About() {
         {/* Our Values */}
         <section className="bg-white py-16 sm:py-20">
           <div className="container">
-
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs uppercase tracking-[0.2em] text-[#8A7830]">
                 What We Stand For
@@ -286,13 +270,12 @@ export default function About() {
               </h2>
 
               <p className="mt-3 text-sm text-[#68685E]">
-                Every detail reflects our commitment to thoughtful
-                ingredients, traditional inspiration and mindful care.
+                Every detail reflects our commitment to thoughtful ingredients,
+                traditional inspiration and mindful care.
               </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
               {values.map((value) => {
                 const Icon = value.icon;
 
@@ -315,7 +298,6 @@ export default function About() {
                   </div>
                 );
               })}
-
             </div>
           </div>
         </section>
@@ -323,9 +305,7 @@ export default function About() {
         {/* Closing CTA */}
         <section className="bg-[#FAF8EF] py-12 sm:py-16">
           <div className="container">
-
             <div className="bg-[#eefce0] border border-[#E5C8BC] rounded-2xl px-6 py-10 sm:px-10 sm:py-12 text-center">
-
               <div className="mx-auto w-12 h-12 rounded-full bg-[#173D2C] text-white flex items-center justify-center">
                 <Sparkles size={22} />
               </div>
@@ -335,8 +315,8 @@ export default function About() {
               </h2>
 
               <p className="mt-3 max-w-xl mx-auto text-sm text-[#68685E] leading-relaxed">
-                Discover thoughtfully crafted Ayurvedic hair care,
-                inspired by nature and traditional botanical wisdom.
+                Discover thoughtfully crafted Ayurvedic hair care, inspired by
+                nature and traditional botanical wisdom.
               </p>
 
               <div className="mt-6">
@@ -345,11 +325,9 @@ export default function About() {
                   <ArrowRight size={15} />
                 </Button>
               </div>
-
             </div>
           </div>
         </section>
-
       </main>
 
       <Footer />

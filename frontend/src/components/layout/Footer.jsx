@@ -57,14 +57,17 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
+          {/* Contact */}
           <div className="text-center md:text-right">
             <h4 className="font-semibold text-base mb-2">Contact Us</h4>
 
             <a
-              href="mailto:support@bkayurvedalife.com"
-              className="text-sm text-[#E5D9BC] hover:text-white transition-colors break-all"
+              href="https://www.instagram.com/bk_ayurveda_life_hair_oil/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-[#E5D9BC] hover:text-white transition-colors"
             >
-              support@bkayurvedalife.com
+              @bk_ayurveda_life_hair_oil
             </a>
           </div>
         </div>
